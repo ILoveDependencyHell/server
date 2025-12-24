@@ -11,4 +11,5 @@ config_version=5
 [application]
 
 config/name="Server"
+run/main_scene="uid://ccux1h7jma7uk"
 config/features=PackedStringArray("4.5")
